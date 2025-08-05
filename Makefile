@@ -44,7 +44,7 @@ example: $(LIBRARY)
 
 # Direct compilation example (recommended)
 example_direct:
-	$(CXX) $(CXXFLAGS) examples/example.cpp token_est.cpp -o examples/example
+	$(CXX) $(CXXFLAGS) -I. examples/example.cpp token_est.cpp -o examples/example
 
 # Clean build files
 clean:
